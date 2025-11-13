@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samar Pratap Yadav - Full Stack Web Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-900 text-white font-sans">
+    <!-- Header -->
+    <header class="fixed top-0 w-full bg-gray-800 bg-opacity-90 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold">Samar Pratap Yadav</h1>
+            <ul class="hidden md:flex space-x-6">
+                <li><a href="#about" class="hover:text-blue-400 transition">About</a></li>
+                <li><a href="#education" class="hover:text-blue-400 transition">Education</a></li>
+                <li><a href="#projects" class="hover:text-blue-400 transition">Projects</a></li>
+                <li><a href="#skills" class="hover:text-blue-400 transition">Skills</a></li>
+                <li><a href="#experience" class="hover:text-blue-400 transition">Experience</a></li>
+                <li><a href="#achievements" class="hover:text-blue-400 transition">Achievements</a></li>
+                <li><a href="#contact" class="hover:text-blue-400 transition">Contact</a></li>
+            </ul>
+            <button class="md:hidden" onclick="toggleMenu()" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+        </nav>
+        <ul id="mobile-menu" class="md:hidden hidden bg-gray-800 px-6 py-4 space-y-2">
+            <li><a href="#about" class="block hover:text-blue-400 transition">About</a></li>
+            <li><a href="#education" class="block hover:text-blue-400 transition">Education</a></li>
+            <li><a href="#projects" class="block hover:text-blue-400 transition">Projects</a></li>
+            <li><a href="#skills" class="block hover:text-blue-400 transition">Skills</a></li>
+            <li><a href="#experience" class="block hover:text-blue-400 transition">Experience</a></li>
+            <li><a href="#achievements" class="block hover:text-blue-400 transition">Achievements</a></li>
+            <li><a href="#contact" class="block hover:text-blue-400 transition">Contact</a></li>
+        </ul>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="min-h-screen flex items-center bg-gradient-to-br from-blue-900 via-purple-900 to-indigo-900 relative overflow-hidden pt-16 md:pt-0 pb-8 md:pb-0">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center justify-between relative z-10">
+            <div class="md:w-2/3 text-center md:text-left">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 text-white animate-fade-in">Samar Pratap Yadav</h1>
+                <p class="text-xl md:text-2xl mb-4 text-white animate-typing">Full Stack Web Developer</p>
+                <p class="text-lg md:text-xl mb-8 text-blue-200 animate-fade-in" style="animation-delay: 1s;">
+                    Passionate developer with expertise in MERN stack, creating innovative web solutions and solving complex problems through code.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#contact" class="bg-white text-blue-900 hover:bg-blue-100 px-8 py-3 rounded-full text-lg font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg glow-border">Get In Touch</a>
+                    <a href="assets/Samar_Yadav_MNNIT.pdf" target="_blank" class="bg-transparent border-2 border-white text-white hover:bg-white hover:text-blue-900 px-8 py-3 rounded-full text-lg font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg glow-border">View Resume</a>
+                </div>
+            </div>
+            <div class="md:w-1/3 mt-8 md:mt-0 flex justify-center">
+                <img src="assets/photo.jpeg" alt="Samar Pratap Yadav" class="w-64 h-80 md:w-72 md:h-96 rounded-lg shadow-2xl border-4 border-white">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16">About Me</h2>
+            <p class="text-xl text-center max-w-4xl mx-auto">
+                Passionate Full Stack Web Developer with a strong foundation in Electrical Engineering. I love creating efficient, user-friendly web applications and solving complex problems through code.
+            </p>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-24 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16">Education</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-800 p-8 rounded-lg shadow-lg animate-on-scroll glow-border">
+                    <h3 class="text-2xl font-semibold mb-4">B.Tech Electrical Engineering</h3>
+                    <p class="text-blue-400 text-lg">Motilal Nehru National Institute of Technology, Allahabad</p>
+                    <p class="text-lg">CPI: 8.06 (till 6th sem)</p>
+                </div>
+                <div class="bg-gray-800 p-8 rounded-lg shadow-lg animate-on-scroll glow-border">
+                    <h3 class="text-2xl font-semibold mb-4">12th Grade</h3>
+                    <p class="text-blue-400 text-lg">Jawahar Navodaya Vidyalaya, Varanasi</p>
+                    <p class="text-lg">Central Board Of Secondary Education</p>
+                    <p class="text-lg">Percentage: 86%</p>
+                </div>
+                <div class="bg-gray-800 p-8 rounded-lg shadow-lg animate-on-scroll glow-border">
+                    <h3 class="text-2xl font-semibold mb-4">10th Grade</h3>
+                    <p class="text-blue-400 text-lg">Jawahar Navodaya Vidyalaya, Mau</p>
+                    <p class="text-lg">Central Board Of Secondary Education</p>
+                    <p class="text-lg">Percentage: 96%</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-24 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16">Personal Projects</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-900 p-8 rounded-lg shadow-lg animate-on-scroll glow-border">
+                    <h3 class="text-3xl font-semibold mb-6">Food Delivery App</h3>
+                    <p class="mb-6 text-lg">A responsive food delivery web app with user and admin dashboards using MERN stack. Features include menu browsing, cart management, order tracking, and Stripe payment integration.</p>
+                    <p class="text-base text-gray-400 mb-6">Technologies: ReactJS, NodeJS, ExpressJS, MongoDB, TailwindCSS, Stripe API</p>
+                    <a href="https://food-delivery-git-master-samar-pratap-yadavs-projects.vercel.app/" target="_blank" rel="noopener noreferrer" class="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded transition text-lg glow-border">Live Demo</a>
+                </div>
+                <div class="bg-gray-900 p-8 rounded-lg shadow-lg animate-on-scroll glow-border">
+                    <h3 class="text-3xl font-semibold mb-6">Job Seeker Portal</h3>
+                    <p class="mb-6 text-lg">A MERN stack job portal with role-based functionality for employers and job seekers. Includes job posting, application tracking, and secure file uploads.</p>
+                    <p class="text-base text-gray-400 mb-6">Technologies: ReactJS, NodeJS, ExpressJS, MongoDB, TailwindCSS, Cloudinary</p>
+                    <a href="https://job-seekerweb.netlify.app/" target="_blank" rel="noopener noreferrer" class="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded transition text-lg glow-border">Live Demo</a>
+                </div>
+                <div class="bg-gray-900 p-8 rounded-lg shadow-lg animate-on-scroll glow-border">
+                    <h3 class="text-3xl font-semibold mb-6">Gym Hunger</h3>
+                    <p class="mb-6 text-lg">A gym management website useful for both gym owners and users. Currently working on features for the users.</p>
+                    <p class="text-base text-gray-400 mb-6">Technologies: ReactJS, NodeJS, ExpressJS, MongoDB, TailwindCSS</p>
+                    <a href="https://gym-hunger.vercel.app/" target="_blank" rel="noopener noreferrer" class="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded transition text-lg glow-border">Live Demo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-24 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16">Skills & Interests</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-4xl font-semibold mb-6">Technical Skills</h3>
+                    <div class="mb-6">
+                        <p class="font-medium text-xl">Languages:</p>
+                        <p class="text-xl">C, C++, JavaScript, HTML</p>
+                    </div>
+                    <div class="mb-6">
+                        <p class="font-medium text-xl">Frontend:</p>
+                        <p class="text-xl">CSS, Tailwind CSS, ReactJS</p>
+                    </div>
+                    <div class="mb-6">
+                        <p class="font-medium text-xl">Backend & Database:</p>
+                        <p class="text-xl">NodeJS, ExpressJS, MySQL, MongoDB</p>
+                    </div>
+                    <div class="mb-6">
+                        <p class="font-medium text-xl">Tools:</p>
+                        <p class="text-xl">Windows, Visual Studio Code, GitHub, Bootstrap, Git, Postman</p>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-4xl font-semibold mb-6">Areas of Interest</h3>
+                    <p class="text-xl">Data Structure and Algorithm, Web Development, DBMS, OS, Computer Networking, OOPs</p>
+                    <h3 class="text-4xl font-semibold mb-6 mt-10">Soft Skills</h3>
+                    <p class="text-xl">Problem-Solving, Teamwork, Adaptability, Leadership, Communication, Critical Thinking</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-24 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16">Positions of Responsibility</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-gray-900 p-8 rounded-lg shadow-lg animate-on-scroll glow-border">
+                    <h3 class="text-2xl font-semibold mb-4">Coordinator, Athletics Club</h3>
+                    <p class="text-lg">Acquired 10 Lakh+ funds for the flagship event and sports equipments</p>
+                </div>
+                <div class="bg-gray-900 p-8 rounded-lg shadow-lg animate-on-scroll glow-border">
+                    <h3 class="text-2xl font-semibold mb-4">Head Counselor</h3>
+                    <p class="text-lg">Mentored more than 150 students in 2023 and 2024 at GAIL Super 100 Kanpur</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="py-24 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16">Achievements</h2>
+            <ul class="space-y-6">
+                <li class="bg-gray-800 p-6 rounded-lg shadow-lg animate-on-scroll text-lg glow-border"><i class="fas fa-trophy text-yellow-500 mr-3"></i>Solved 1000+ problems across different coding platforms</li>
+                <li class="bg-gray-800 p-6 rounded-lg shadow-lg animate-on-scroll text-lg glow-border"><i class="fas fa-medal text-yellow-500 mr-3"></i>Secure Rank-266 in GFG Weekly Contest-200</li>
+                <li class="bg-gray-800 p-6 rounded-lg shadow-lg animate-on-scroll text-lg glow-border"><i class="fas fa-star text-yellow-500 mr-3"></i>3 star coder on GeeksforGeeks</li>
+                <li class="bg-gray-800 p-6 rounded-lg shadow-lg animate-on-scroll text-lg glow-border"><i class="fas fa-medal text-silver-500 mr-3"></i>Got Silver and Bronze medal in All India InterNIT Athletics Javelin Throw</li>
+                <li class="bg-gray-800 p-6 rounded-lg shadow-lg animate-on-scroll text-lg glow-border"><i class="fas fa-medal text-yellow-500 mr-3"></i>Got Bronze medal in Spardha (IIT BHU) Javelin Throw</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Coding Profiles Section -->
+    <section id="profiles" class="py-24 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16">Coding Profiles</h2>
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-6 md:space-y-0 md:space-x-8">
+                <a href="https://github.com/samarpratapjnv046" target="_blank" rel="noopener noreferrer" class="bg-gray-900 p-6 rounded-lg shadow-lg hover:bg-gray-700 transition animate-on-scroll glow-border w-full md:flex-1">
+                    <i class="fab fa-github text-4xl text-gray-300"></i>
+                    <p class="mt-3 text-lg">GitHub</p>
+                </a>
+                <a href="https://leetcode.com/u/samarpratapjnv046" target="_blank" rel="noopener noreferrer" class="bg-gray-900 p-6 rounded-lg shadow-lg hover:bg-gray-700 transition animate-on-scroll glow-border w-full md:flex-1">
+                    <img src="assets/leetcode.png" alt="LeetCode" class="w-16 h-16 mx-auto">
+                    <p class="mt-3 text-lg">LeetCode</p>
+                </a>
+                <a href="https://www.geeksforgeeks.org/user/samarprat4hsk/" target="_blank" rel="noopener noreferrer" class="bg-gray-900 p-6 rounded-lg shadow-lg hover:bg-gray-700 transition animate-on-scroll glow-border w-full md:flex-1">
+                    <i class="fas fa-code text-4xl text-green-500"></i>
+                    <p class="mt-3 text-lg">GeeksforGeeks</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-gray-900">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-5xl font-bold mb-16">Contact Me</h2>
+            <div class="space-y-12">
+                <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-8">
+                    <p class="text-xl"><i class="fas fa-phone mr-3"></i>+91-8543002135</p>
+                    <p class="text-xl"><i class="fas fa-envelope mr-3"></i>yadavsamarpratap046@gmail.com</p>
+                </div>
+                <div class="flex justify-center space-x-12">
+                    <a href="https://www.linkedin.com/in/samar-pratap-yadav-2b7385276/" target="_blank" rel="noopener noreferrer" class="text-5xl text-blue-500 hover:text-blue-400 transition"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://www.instagram.com/samarpratapjnv046/" target="_blank" rel="noopener noreferrer" class="text-5xl text-pink-500 hover:text-pink-400 transition"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
